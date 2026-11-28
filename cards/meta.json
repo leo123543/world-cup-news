@@ -1,41 +1,44 @@
 {
-  "generated_at": "2026-11-28T15:29:42.439260+08:00",
-  "generated_at_display": "Nov 28, 2026 · 03:29 PM HKT",
+  "generated_at": "2026-11-29T03:27:45.469057+08:00",
+  "generated_at_display": "Nov 29, 2026 · 03:27 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "24m ago",
+      "title": "Bayern struggle without Kane as Kimmich sent off in Hamburg draw",
+      "source": "Sky Sports",
+      "virality_score": 60,
+      "pub_ago": "26m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261128_1529_card1_916.png",
-        "169": "cards/20261128_1529_card1_169.png"
+        "916": "cards/20261129_0327_card1_916.png",
+        "169": "cards/20261129_0327_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'It doesn't come from me' - Eckert irked by Southampton's jibes at Boro",
+      "title": "All Blacks bite back in Nations Championship dismantling of England",
+      "source": "Sky Sports",
+      "virality_score": 55,
+      "pub_ago": "12m ago",
+      "teams": [
+        "England",
+        "New Zealand"
+      ],
+      "files": {
+        "916": "cards/20261129_0327_card2_916.png",
+        "169": "cards/20261129_0327_card2_169.png"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "From jeers to European dreams - how Farke transformed Leeds",
       "source": "BBC Sport",
       "virality_score": 53,
       "pub_ago": "35m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261128_1529_card2_916.png",
-        "169": "cards/20261128_1529_card2_169.png"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "How a football team rebuilt after 19 players died in plane crash",
-      "source": "BBC Sport",
-      "virality_score": 52,
-      "pub_ago": "58m ago",
-      "teams": [],
-      "files": {
-        "916": "cards/20261128_1529_card3_916.png",
-        "169": "cards/20261128_1529_card3_169.png"
+        "916": "cards/20261129_0327_card3_916.png",
+        "169": "cards/20261129_0327_card3_169.png"
       }
     }
   ]
