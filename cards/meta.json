@@ -1,44 +1,41 @@
 {
-  "generated_at": "2026-11-29T03:27:45.469057+08:00",
-  "generated_at_display": "Nov 29, 2026 · 03:27 AM HKT",
+  "generated_at": "2026-11-29T15:01:17.556877+08:00",
+  "generated_at_display": "Nov 29, 2026 · 03:01 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Bayern struggle without Kane as Kimmich sent off in Hamburg draw",
-      "source": "Sky Sports",
-      "virality_score": 60,
-      "pub_ago": "26m ago",
+      "title": "Derby day arrives as Liverpool find belief again with Iraola",
+      "source": "BBC Sport",
+      "virality_score": 55,
+      "pub_ago": "52m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261129_0327_card1_916.png",
-        "169": "cards/20261129_0327_card1_169.png"
+        "916": "cards/20261129_1500_card1_916.png",
+        "169": "cards/20261129_1500_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "All Blacks bite back in Nations Championship dismantling of England",
-      "source": "Sky Sports",
-      "virality_score": 55,
-      "pub_ago": "12m ago",
-      "teams": [
-        "England",
-        "New Zealand"
-      ],
+      "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+      "source": "BBC Sport",
+      "virality_score": 54,
+      "pub_ago": "9m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261129_0327_card2_916.png",
-        "169": "cards/20261129_0327_card2_169.png"
+        "916": "cards/20261129_1500_card2_916.png",
+        "169": "cards/20261129_1500_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "From jeers to European dreams - how Farke transformed Leeds",
+      "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
       "source": "BBC Sport",
       "virality_score": 53,
-      "pub_ago": "35m ago",
+      "pub_ago": "34m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261129_0327_card3_916.png",
-        "169": "cards/20261129_0327_card3_169.png"
+        "916": "cards/20261129_1500_card3_916.png",
+        "169": "cards/20261129_1500_card3_169.png"
       }
     }
   ]
