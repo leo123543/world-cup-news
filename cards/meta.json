@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-11-30T03:50:16.836027+08:00",
-  "generated_at_display": "Nov 30, 2026 · 03:50 AM HKT",
+  "generated_at": "2026-11-30T15:50:20.174810+08:00",
+  "generated_at_display": "Nov 30, 2026 · 03:50 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "'We made life very difficult for ourselves' - Arteta",
+      "title": "Underdogs Wales aim to take down 'top dogs' Norway",
       "source": "BBC Sport",
-      "virality_score": 57,
-      "pub_ago": "3m ago",
-      "teams": [],
+      "virality_score": 66,
+      "pub_ago": "2h ago",
+      "teams": [
+        "Wales"
+      ],
       "files": {
-        "916": "cards/20261130_0349_card1_916.png",
-        "169": "cards/20261130_0349_card1_169.png"
+        "916": "cards/20261130_1549_card1_916.png",
+        "169": "cards/20261130_1549_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'Shocker', 'Disgrace', 'Unbelievable' - Pundits analyse VAR penalty controversy",
-      "source": "Sky Sports",
+      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "source": "BBC Sport",
       "virality_score": 54,
-      "pub_ago": "1h ago",
+      "pub_ago": "12m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261130_0349_card2_916.png",
-        "169": "cards/20261130_0349_card2_169.png"
+        "916": "cards/20261130_1549_card2_916.png",
+        "169": "cards/20261130_1549_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Man City denied late penalty by VAR in stormy draw with Arsenal",
-      "source": "Sky Sports",
-      "virality_score": 52,
-      "pub_ago": "1h ago",
+      "title": "Hassan removes Celtic mentions from social media - gossip",
+      "source": "BBC Sport",
+      "virality_score": 54,
+      "pub_ago": "16m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261130_0349_card3_916.png",
-        "169": "cards/20261130_0349_card3_169.png"
+        "916": "cards/20261130_1549_card3_916.png",
+        "169": "cards/20261130_1549_card3_169.png"
       }
     }
   ]
