@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-01T08:50:32.367204+08:00",
-  "generated_at_display": "Dec 01, 2026 · 08:50 AM HKT",
+  "generated_at": "2026-12-01T23:46:39.421418+08:00",
+  "generated_at_display": "Dec 01, 2026 · 11:46 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
+      "title": "Man Utd director of football Wilcox leaves club",
+      "source": "BBC Sport",
+      "virality_score": 51,
+      "pub_ago": "1h ago",
+      "teams": [],
+      "files": {
+        "916": "cards/20261201_2346_card1_916.png",
+        "169": "cards/20261201_2346_card1_169.png"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Ukraine vs England team news LIVE!",
       "source": "Sky Sports",
-      "virality_score": 52,
-      "pub_ago": "4h ago",
+      "virality_score": 49,
+      "pub_ago": "16m ago",
       "teams": [
         "England",
         "Ukraine"
       ],
       "files": {
-        "916": "cards/20261201_0850_card1_916.png",
-        "169": "cards/20261201_0850_card1_169.png"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "BBC Women's Football Weekly",
-      "source": "BBC Sport",
-      "virality_score": 51,
-      "pub_ago": "5h ago",
-      "teams": [],
-      "files": {
-        "916": "cards/20261201_0850_card2_916.png",
-        "169": "cards/20261201_0850_card2_169.png"
+        "916": "cards/20261201_2346_card2_916.png",
+        "169": "cards/20261201_2346_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
+      "title": "Littler would pick Man Utd staying up over third world title",
       "source": "BBC Sport",
       "virality_score": 47,
       "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261201_0850_card3_916.png",
-        "169": "cards/20261201_0850_card3_169.png"
+        "916": "cards/20261201_2346_card3_916.png",
+        "169": "cards/20261201_2346_card3_169.png"
       }
     }
   ]
