@@ -1,43 +1,44 @@
 {
-  "generated_at": "2026-11-30T15:50:20.174810+08:00",
-  "generated_at_display": "Nov 30, 2026 · 03:50 PM HKT",
+  "generated_at": "2026-12-01T08:50:32.367204+08:00",
+  "generated_at_display": "Dec 01, 2026 · 08:50 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Underdogs Wales aim to take down 'top dogs' Norway",
-      "source": "BBC Sport",
-      "virality_score": 66,
-      "pub_ago": "2h ago",
+      "title": "Three key questions as Lionesses' prepare for pivotal World Cup playoff",
+      "source": "Sky Sports",
+      "virality_score": 52,
+      "pub_ago": "4h ago",
       "teams": [
-        "Wales"
+        "England",
+        "Ukraine"
       ],
       "files": {
-        "916": "cards/20261130_1549_card1_916.png",
-        "169": "cards/20261130_1549_card1_169.png"
+        "916": "cards/20261201_0850_card1_916.png",
+        "169": "cards/20261201_0850_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "title": "BBC Women's Football Weekly",
       "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "12m ago",
+      "virality_score": 51,
+      "pub_ago": "5h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261130_1549_card2_916.png",
-        "169": "cards/20261130_1549_card2_169.png"
+        "916": "cards/20261201_0850_card2_916.png",
+        "169": "cards/20261201_0850_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Hassan removes Celtic mentions from social media - gossip",
+      "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
       "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "16m ago",
+      "virality_score": 47,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261130_1549_card3_916.png",
-        "169": "cards/20261130_1549_card3_169.png"
+        "916": "cards/20261201_0850_card3_916.png",
+        "169": "cards/20261201_0850_card3_169.png"
       }
     }
   ]
