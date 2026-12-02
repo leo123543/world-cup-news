@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-01T23:46:39.421418+08:00",
-  "generated_at_display": "Dec 01, 2026 · 11:46 PM HKT",
+  "generated_at": "2026-12-02T17:58:28.957099+08:00",
+  "generated_at_display": "Dec 02, 2026 · 05:58 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Man Utd director of football Wilcox leaves club",
+      "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
       "source": "BBC Sport",
-      "virality_score": 51,
+      "virality_score": 68,
       "pub_ago": "1h ago",
-      "teams": [],
+      "teams": [
+        "Poland"
+      ],
       "files": {
-        "916": "cards/20261201_2346_card1_916.png",
-        "169": "cards/20261201_2346_card1_169.png"
+        "916": "cards/20261202_1758_card1_916.png",
+        "169": "cards/20261202_1758_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Ukraine vs England team news LIVE!",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "16m ago",
+      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+      "source": "BBC Sport",
+      "virality_score": 62,
+      "pub_ago": "2h ago",
       "teams": [
-        "England",
-        "Ukraine"
+        "Scotland"
       ],
       "files": {
-        "916": "cards/20261201_2346_card2_916.png",
-        "169": "cards/20261201_2346_card2_169.png"
+        "916": "cards/20261202_1758_card2_916.png",
+        "169": "cards/20261202_1758_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Littler would pick Man Utd staying up over third world title",
+      "title": "Cutting edge proves costly for 'surprised' Scotland",
       "source": "BBC Sport",
-      "virality_score": 47,
+      "virality_score": 62,
       "pub_ago": "2h ago",
-      "teams": [],
+      "teams": [
+        "Scotland"
+      ],
       "files": {
-        "916": "cards/20261201_2346_card3_916.png",
-        "169": "cards/20261201_2346_card3_169.png"
+        "916": "cards/20261202_1758_card3_916.png",
+        "169": "cards/20261202_1758_card3_169.png"
       }
     }
   ]
