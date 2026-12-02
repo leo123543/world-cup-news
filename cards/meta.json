@@ -1,47 +1,41 @@
 {
-  "generated_at": "2026-12-02T17:58:28.957099+08:00",
-  "generated_at_display": "Dec 02, 2026 · 05:58 PM HKT",
+  "generated_at": "2026-12-03T05:20:13.229345+08:00",
+  "generated_at_display": "Dec 03, 2026 · 05:20 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "'Every cap gets better' - O'Sullivan equals Republic of Ireland record",
+      "title": "Ronaldo 'nervous' when son joined Al-Nassr training",
       "source": "BBC Sport",
-      "virality_score": 68,
+      "virality_score": 61,
       "pub_ago": "1h ago",
-      "teams": [
-        "Poland"
-      ],
+      "teams": [],
       "files": {
-        "916": "cards/20261202_1758_card1_916.png",
-        "169": "cards/20261202_1758_card1_169.png"
+        "916": "cards/20261203_0519_card1_916.png",
+        "169": "cards/20261203_0519_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+      "title": "Actor Jackman 'on verge of Norwich investment'",
       "source": "BBC Sport",
-      "virality_score": 62,
-      "pub_ago": "2h ago",
-      "teams": [
-        "Scotland"
-      ],
+      "virality_score": 55,
+      "pub_ago": "7m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261202_1758_card2_916.png",
-        "169": "cards/20261202_1758_card2_169.png"
+        "916": "cards/20261203_0519_card2_916.png",
+        "169": "cards/20261203_0519_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Cutting edge proves costly for 'surprised' Scotland",
+      "title": "Liverpool offer Mac Allister new deal - Thursday's gossip",
       "source": "BBC Sport",
-      "virality_score": 62,
-      "pub_ago": "2h ago",
-      "teams": [
-        "Scotland"
-      ],
+      "virality_score": 51,
+      "pub_ago": "1h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261202_1758_card3_916.png",
-        "169": "cards/20261202_1758_card3_169.png"
+        "916": "cards/20261203_0519_card3_916.png",
+        "169": "cards/20261203_0519_card3_169.png"
       }
     }
   ]
