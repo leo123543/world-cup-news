@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-04T08:56:05.991131+08:00",
-  "generated_at_display": "Dec 04, 2026 · 08:56 AM HKT",
+  "generated_at": "2026-12-05T04:13:26.617805+08:00",
+  "generated_at_display": "Dec 05, 2026 · 04:13 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Bergvall rescues a point for Spurs against Fulham",
+      "title": "Wales ready to deliver in World Cup play-off",
       "source": "BBC Sport",
-      "virality_score": 58,
-      "pub_ago": "2h ago",
-      "teams": [],
+      "virality_score": 63,
+      "pub_ago": "3h ago",
+      "teams": [
+        "Wales"
+      ],
       "files": {
-        "916": "cards/20261204_0855_card1_916.png",
-        "169": "cards/20261204_0855_card1_169.png"
+        "916": "cards/20261205_0413_card1_916.png",
+        "169": "cards/20261205_0413_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Who has made Troy's Premier League team of the week?",
+      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
       "source": "BBC Sport",
-      "virality_score": 52,
-      "pub_ago": "50m ago",
+      "virality_score": 50,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261204_0855_card2_916.png",
-        "169": "cards/20261204_0855_card2_169.png"
+        "916": "cards/20261205_0413_card2_916.png",
+        "169": "cards/20261205_0413_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
-      "source": "BBC Sport",
+      "title": "Andrews: How fearless Brentford are disrupting the elite",
+      "source": "Sky Sports",
       "virality_score": 48,
-      "pub_ago": "2h ago",
+      "pub_ago": "44m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261204_0855_card3_916.png",
-        "169": "cards/20261204_0855_card3_169.png"
+        "916": "cards/20261205_0413_card3_916.png",
+        "169": "cards/20261205_0413_card3_169.png"
       }
     }
   ]
