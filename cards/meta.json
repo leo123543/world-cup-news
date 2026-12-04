@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-03T22:20:29.671973+08:00",
-  "generated_at_display": "Dec 03, 2026 · 10:20 PM HKT",
+  "generated_at": "2026-12-04T08:56:05.991131+08:00",
+  "generated_at_display": "Dec 04, 2026 · 08:56 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Players call for voting rights on Fifa Council",
+      "title": "Bergvall rescues a point for Spurs against Fulham",
       "source": "BBC Sport",
-      "virality_score": 64,
-      "pub_ago": "1h ago",
-      "teams": [],
-      "files": {
-        "916": "cards/20261203_2220_card1_916.png",
-        "169": "cards/20261203_2220_card1_169.png"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Euro latest: Barcelona winger Yamal out until new year with hamstring injury",
-      "source": "Sky Sports",
-      "virality_score": 62,
-      "pub_ago": "26m ago",
-      "teams": [],
-      "files": {
-        "916": "cards/20261203_2220_card2_916.png",
-        "169": "cards/20261203_2220_card2_169.png"
-      }
-    },
-    {
-      "rank": 3,
-      "title": "Ex-players call for FIFA votes in open letter to Infantino",
-      "source": "Sky Sports",
       "virality_score": 58,
       "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261203_2220_card3_916.png",
-        "169": "cards/20261203_2220_card3_169.png"
+        "916": "cards/20261204_0855_card1_916.png",
+        "169": "cards/20261204_0855_card1_169.png"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Who has made Troy's Premier League team of the week?",
+      "source": "BBC Sport",
+      "virality_score": 52,
+      "pub_ago": "50m ago",
+      "teams": [],
+      "files": {
+        "916": "cards/20261204_0855_card2_916.png",
+        "169": "cards/20261204_0855_card2_169.png"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
+      "source": "BBC Sport",
+      "virality_score": 48,
+      "pub_ago": "2h ago",
+      "teams": [],
+      "files": {
+        "916": "cards/20261204_0855_card3_916.png",
+        "169": "cards/20261204_0855_card3_169.png"
       }
     }
   ]
