@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-05T04:13:26.617805+08:00",
-  "generated_at_display": "Dec 05, 2026 · 04:13 AM HKT",
+  "generated_at": "2026-12-05T15:21:28.863849+08:00",
+  "generated_at_display": "Dec 05, 2026 · 03:21 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Wales ready to deliver in World Cup play-off",
+      "title": "Man-management is harder without full control of your club - Pulis",
       "source": "BBC Sport",
-      "virality_score": 63,
-      "pub_ago": "3h ago",
-      "teams": [
-        "Wales"
-      ],
+      "virality_score": 55,
+      "pub_ago": "8m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261205_0413_card1_916.png",
-        "169": "cards/20261205_0413_card1_169.png"
+        "916": "cards/20261205_1521_card1_916.png",
+        "169": "cards/20261205_1521_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
       "source": "BBC Sport",
-      "virality_score": 50,
-      "pub_ago": "1h ago",
+      "virality_score": 53,
+      "pub_ago": "33m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261205_0413_card2_916.png",
-        "169": "cards/20261205_0413_card2_169.png"
+        "916": "cards/20261205_1521_card2_916.png",
+        "169": "cards/20261205_1521_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Andrews: How fearless Brentford are disrupting the elite",
-      "source": "Sky Sports",
-      "virality_score": 48,
-      "pub_ago": "44m ago",
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "virality_score": 53,
+      "pub_ago": "27m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261205_0413_card3_916.png",
-        "169": "cards/20261205_0413_card3_169.png"
+        "916": "cards/20261205_1521_card3_916.png",
+        "169": "cards/20261205_1521_card3_169.png"
       }
     }
   ]
