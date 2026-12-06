@@ -1,41 +1,45 @@
 {
-  "generated_at": "2026-12-06T15:08:20.029188+08:00",
-  "generated_at_display": "Dec 06, 2026 · 03:08 PM HKT",
+  "generated_at": "2026-12-07T03:47:42.912628+08:00",
+  "generated_at_display": "Dec 07, 2026 · 03:47 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
-      "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "44m ago",
+      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
+      "source": "Sky Sports",
+      "virality_score": 61,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261206_1508_card1_916.png",
-        "169": "cards/20261206_1508_card1_169.png"
+        "916": "cards/20261207_0347_card1_916.png",
+        "169": "cards/20261207_0347_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Who am I? Plus today's other quizzes",
+      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
       "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "10m ago",
+      "virality_score": 57,
+      "pub_ago": "21m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261206_1508_card2_916.png",
-        "169": "cards/20261206_1508_card2_169.png"
+        "916": "cards/20261207_0347_card2_916.png",
+        "169": "cards/20261207_0347_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Dubois: Fury-Joshua winner will come looking for me",
-      "source": "Sky Sports",
-      "virality_score": 52,
-      "pub_ago": "7m ago",
-      "teams": [],
+      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "source": "BBC Sport",
+      "virality_score": 55,
+      "pub_ago": "50m ago",
+      "teams": [
+        "England",
+        "Serbia",
+        "Romania"
+      ],
       "files": {
-        "916": "cards/20261206_1508_card3_916.png",
-        "169": "cards/20261206_1508_card3_169.png"
+        "916": "cards/20261207_0347_card3_916.png",
+        "169": "cards/20261207_0347_card3_169.png"
       }
     }
   ]
