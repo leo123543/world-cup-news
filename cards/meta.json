@@ -1,45 +1,43 @@
 {
-  "generated_at": "2026-12-07T03:47:42.912628+08:00",
-  "generated_at_display": "Dec 07, 2026 · 03:47 AM HKT",
+  "generated_at": "2026-12-07T15:45:24.336662+08:00",
+  "generated_at_display": "Dec 07, 2026 · 03:45 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "McLaren lose third in championship to Red Bull after Norris given penalty",
-      "source": "Sky Sports",
-      "virality_score": 61,
-      "pub_ago": "1h ago",
-      "teams": [],
+      "title": "Is this the end for Wales' golden generation?",
+      "source": "BBC Sport",
+      "virality_score": 66,
+      "pub_ago": "2h ago",
+      "teams": [
+        "Wales"
+      ],
       "files": {
-        "916": "cards/20261207_0347_card1_916.png",
-        "169": "cards/20261207_0347_card1_169.png"
+        "916": "cards/20261207_1545_card1_916.png",
+        "169": "cards/20261207_1545_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos",
-      "source": "BBC Sport",
-      "virality_score": 57,
-      "pub_ago": "21m ago",
+      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
+      "source": "Sky Sports",
+      "virality_score": 59,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261207_0347_card2_916.png",
-        "169": "cards/20261207_0347_card2_169.png"
+        "916": "cards/20261207_1545_card2_916.png",
+        "169": "cards/20261207_1545_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
+      "title": "'Barron future at Middlebrough in further doubt' - gossip",
       "source": "BBC Sport",
       "virality_score": 55,
-      "pub_ago": "50m ago",
-      "teams": [
-        "England",
-        "Serbia",
-        "Romania"
-      ],
+      "pub_ago": "3m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261207_0347_card3_916.png",
-        "169": "cards/20261207_0347_card3_169.png"
+        "916": "cards/20261207_1545_card3_916.png",
+        "169": "cards/20261207_1545_card3_169.png"
       }
     }
   ]
