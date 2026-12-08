@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-08T18:45:11.502719+08:00",
-  "generated_at_display": "Dec 08, 2026 · 06:45 PM HKT",
+  "generated_at": "2026-12-09T06:57:40.449386+08:00",
+  "generated_at_display": "Dec 09, 2026 · 06:57 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
+      "title": "Greedy Wrexham take nothing for granted amid upturn",
       "source": "BBC Sport",
-      "virality_score": 59,
-      "pub_ago": "1h ago",
+      "virality_score": 54,
+      "pub_ago": "9m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_1844_card1_916.png",
-        "169": "cards/20261208_1844_card1_169.png"
+        "916": "cards/20261209_0657_card1_916.png",
+        "169": "cards/20261209_0657_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "CL talking points: Man City's Rodri reunion, Nusa's PL audition at Man Utd",
+      "title": "Raphinha fires Barcelona to statement victory over Man City",
       "source": "Sky Sports",
-      "virality_score": 58,
-      "pub_ago": "36m ago",
+      "virality_score": 50,
+      "pub_ago": "57m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_1844_card2_916.png",
-        "169": "cards/20261208_1844_card2_169.png"
+        "916": "cards/20261209_0657_card2_916.png",
+        "169": "cards/20261209_0657_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
-      "source": "BBC Sport",
-      "virality_score": 58,
-      "pub_ago": "1h ago",
+      "title": "LATE DRAMA! West Brom given stoppage-time penalty... but ref overturns decision!",
+      "source": "Sky Sports",
+      "virality_score": 50,
+      "pub_ago": "45m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_1844_card3_916.png",
-        "169": "cards/20261208_1844_card3_169.png"
+        "916": "cards/20261209_0657_card3_916.png",
+        "169": "cards/20261209_0657_card3_169.png"
       }
     }
   ]
