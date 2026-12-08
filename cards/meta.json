@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-07T15:45:24.336662+08:00",
-  "generated_at_display": "Dec 07, 2026 · 03:45 PM HKT",
+  "generated_at": "2026-12-08T09:06:15.483475+08:00",
+  "generated_at_display": "Dec 08, 2026 · 09:06 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Is this the end for Wales' golden generation?",
+      "title": "Somali ref denied World Cup duty is given Conference League game",
       "source": "BBC Sport",
-      "virality_score": 66,
+      "virality_score": 67,
       "pub_ago": "2h ago",
-      "teams": [
-        "Wales"
-      ],
+      "teams": [],
       "files": {
-        "916": "cards/20261207_1545_card1_916.png",
-        "169": "cards/20261207_1545_card1_169.png"
+        "916": "cards/20261208_0905_card1_916.png",
+        "169": "cards/20261208_0905_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "The F1 season is over! Rewatch the defining moments of the 2026 season",
-      "source": "Sky Sports",
-      "virality_score": 59,
+      "title": "VAR dominates narrative in cup final dress rehearsal",
+      "source": "BBC Sport",
+      "virality_score": 53,
       "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261207_1545_card2_916.png",
-        "169": "cards/20261207_1545_card2_169.png"
+        "916": "cards/20261208_0905_card2_916.png",
+        "169": "cards/20261208_0905_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "'Barron future at Middlebrough in further doubt' - gossip",
+      "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
       "source": "BBC Sport",
-      "virality_score": 55,
-      "pub_ago": "3m ago",
+      "virality_score": 52,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261207_1545_card3_916.png",
-        "169": "cards/20261207_1545_card3_169.png"
+        "916": "cards/20261208_0905_card3_916.png",
+        "169": "cards/20261208_0905_card3_169.png"
       }
     }
   ]
