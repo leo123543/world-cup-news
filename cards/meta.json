@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-08T09:06:15.483475+08:00",
-  "generated_at_display": "Dec 08, 2026 · 09:06 AM HKT",
+  "generated_at": "2026-12-08T18:45:11.502719+08:00",
+  "generated_at_display": "Dec 08, 2026 · 06:45 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Somali ref denied World Cup duty is given Conference League game",
+      "title": "'I learned from Ronaldo and Nani' - now Nusa takes on Man Utd",
       "source": "BBC Sport",
-      "virality_score": 67,
-      "pub_ago": "2h ago",
+      "virality_score": 59,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_0905_card1_916.png",
-        "169": "cards/20261208_0905_card1_169.png"
+        "916": "cards/20261208_1844_card1_916.png",
+        "169": "cards/20261208_1844_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "VAR dominates narrative in cup final dress rehearsal",
-      "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "1h ago",
+      "title": "CL talking points: Man City's Rodri reunion, Nusa's PL audition at Man Utd",
+      "source": "Sky Sports",
+      "virality_score": 58,
+      "pub_ago": "36m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_0905_card2_916.png",
-        "169": "cards/20261208_0905_card2_169.png"
+        "916": "cards/20261208_1844_card2_916.png",
+        "169": "cards/20261208_1844_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
+      "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
       "source": "BBC Sport",
-      "virality_score": 52,
-      "pub_ago": "2h ago",
+      "virality_score": 58,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261208_0905_card3_916.png",
-        "169": "cards/20261208_0905_card3_169.png"
+        "916": "cards/20261208_1844_card3_916.png",
+        "169": "cards/20261208_1844_card3_169.png"
       }
     }
   ]
