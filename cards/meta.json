@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-10T10:08:33.995793+08:00",
-  "generated_at_display": "Dec 10, 2026 · 10:08 AM HKT",
+  "generated_at": "2026-12-10T22:12:52.027029+08:00",
+  "generated_at_display": "Dec 10, 2026 · 10:12 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
-      "source": "BBC Sport",
-      "virality_score": 1300,
-      "pub_ago": "31m ago",
-      "teams": [],
+      "title": "Two relegations and 20 managers later, is Spain's sleeping giant waking up?",
+      "source": "Sky Sports",
+      "virality_score": 61,
+      "pub_ago": "1h ago",
+      "teams": [
+        "Spain"
+      ],
       "files": {
-        "916": "cards/20261210_1008_card1_916.png",
-        "169": "cards/20261210_1008_card1_169.png"
+        "916": "cards/20261210_2212_card1_916.png",
+        "169": "cards/20261210_2212_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
-      "source": "BBC Sport",
-      "virality_score": 57,
+      "title": "Mahomes, Chiefs face biggest problem: The rivalry that always delivers",
+      "source": "Sky Sports",
+      "virality_score": 58,
       "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261210_1008_card2_916.png",
-        "169": "cards/20261210_1008_card2_169.png"
+        "916": "cards/20261210_2212_card2_916.png",
+        "169": "cards/20261210_2212_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "title": "Mbappe proves he is still 'king of Europe' with 'magic' display",
       "source": "BBC Sport",
-      "virality_score": 56,
+      "virality_score": 58,
       "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261210_1008_card3_916.png",
-        "169": "cards/20261210_1008_card3_169.png"
+        "916": "cards/20261210_2212_card3_916.png",
+        "169": "cards/20261210_2212_card3_169.png"
       }
     }
   ]
