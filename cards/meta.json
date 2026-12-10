@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-09T18:59:14.116732+08:00",
-  "generated_at_display": "Dec 09, 2026 · 06:59 PM HKT",
+  "generated_at": "2026-12-10T10:08:33.995793+08:00",
+  "generated_at_display": "Dec 10, 2026 · 10:08 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "How Bellingham is building a brand beyond the game",
+      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+      "source": "BBC Sport",
+      "virality_score": 1300,
+      "pub_ago": "31m ago",
+      "teams": [],
+      "files": {
+        "916": "cards/20261210_1008_card1_916.png",
+        "169": "cards/20261210_1008_card1_169.png"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
       "source": "BBC Sport",
       "virality_score": 57,
       "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261209_1858_card1_916.png",
-        "169": "cards/20261209_1858_card1_169.png"
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Man City wrongly denied penalty after Gyokeres handball, rules panel",
-      "source": "Sky Sports",
-      "virality_score": 54,
-      "pub_ago": "28m ago",
-      "teams": [],
-      "files": {
-        "916": "cards/20261209_1858_card2_916.png",
-        "169": "cards/20261209_1858_card2_169.png"
+        "916": "cards/20261210_1008_card2_916.png",
+        "169": "cards/20261210_1008_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
       "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "35m ago",
+      "virality_score": 56,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261209_1858_card3_916.png",
-        "169": "cards/20261209_1858_card3_169.png"
+        "916": "cards/20261210_1008_card3_916.png",
+        "169": "cards/20261210_1008_card3_169.png"
       }
     }
   ]
