@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-10T22:12:52.027029+08:00",
-  "generated_at_display": "Dec 10, 2026 · 10:12 PM HKT",
+  "generated_at": "2026-12-11T13:08:06.155644+08:00",
+  "generated_at_display": "Dec 11, 2026 · 01:08 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Two relegations and 20 managers later, is Spain's sleeping giant waking up?",
+      "title": "December 11th - Open door eleven of the Sky Sports Advent Calendar",
       "source": "Sky Sports",
-      "virality_score": 61,
-      "pub_ago": "1h ago",
-      "teams": [
-        "Spain"
-      ],
+      "virality_score": 50,
+      "pub_ago": "7m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261210_2212_card1_916.png",
-        "169": "cards/20261210_2212_card1_169.png"
+        "916": "cards/20261211_1307_card1_916.png",
+        "169": "cards/20261211_1307_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Mahomes, Chiefs face biggest problem: The rivalry that always delivers",
-      "source": "Sky Sports",
-      "virality_score": 58,
-      "pub_ago": "2h ago",
+      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+      "source": "BBC Sport",
+      "virality_score": 39,
+      "pub_ago": "5h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261210_2212_card2_916.png",
-        "169": "cards/20261210_2212_card2_169.png"
+        "916": "cards/20261211_1307_card2_916.png",
+        "169": "cards/20261211_1307_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Mbappe proves he is still 'king of Europe' with 'magic' display",
+      "title": "Professional footballers face 'double the risk' of motor neurone disease",
       "source": "BBC Sport",
-      "virality_score": 58,
-      "pub_ago": "2h ago",
+      "virality_score": 39,
+      "pub_ago": "4h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261210_2212_card3_916.png",
-        "169": "cards/20261210_2212_card3_169.png"
+        "916": "cards/20261211_1307_card3_916.png",
+        "169": "cards/20261211_1307_card3_169.png"
       }
     }
   ]
