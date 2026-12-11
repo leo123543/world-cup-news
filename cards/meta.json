@@ -1,41 +1,45 @@
 {
-  "generated_at": "2026-12-11T13:08:06.155644+08:00",
-  "generated_at_display": "Dec 11, 2026 · 01:08 PM HKT",
+  "generated_at": "2026-12-11T22:48:04.527775+08:00",
+  "generated_at_display": "Dec 11, 2026 · 10:48 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "December 11th - Open door eleven of the Sky Sports Advent Calendar",
-      "source": "Sky Sports",
-      "virality_score": 50,
-      "pub_ago": "7m ago",
+      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
+      "source": "BBC Sport",
+      "virality_score": 55,
+      "pub_ago": "5m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261211_1307_card1_916.png",
-        "169": "cards/20261211_1307_card1_169.png"
+        "916": "cards/20261211_2247_card1_916.png",
+        "169": "cards/20261211_2247_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+      "title": "Middlesbrough's Lankshear set to miss festive period",
       "source": "BBC Sport",
-      "virality_score": 39,
-      "pub_ago": "5h ago",
+      "virality_score": 55,
+      "pub_ago": "54m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261211_1307_card2_916.png",
-        "169": "cards/20261211_1307_card2_169.png"
+        "916": "cards/20261211_2247_card2_916.png",
+        "169": "cards/20261211_2247_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Professional footballers face 'double the risk' of motor neurone disease",
+      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
       "source": "BBC Sport",
-      "virality_score": 39,
-      "pub_ago": "4h ago",
-      "teams": [],
+      "virality_score": 53,
+      "pub_ago": "5h ago",
+      "teams": [
+        "Brazil",
+        "England",
+        "Spain"
+      ],
       "files": {
-        "916": "cards/20261211_1307_card3_916.png",
-        "169": "cards/20261211_1307_card3_169.png"
+        "916": "cards/20261211_2247_card3_916.png",
+        "169": "cards/20261211_2247_card3_169.png"
       }
     }
   ]
