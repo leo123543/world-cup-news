@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-12T12:58:57.512001+08:00",
-  "generated_at_display": "Dec 12, 2026 · 12:58 PM HKT",
+  "generated_at": "2026-12-12T22:35:50.219732+08:00",
+  "generated_at_display": "Dec 12, 2026 · 10:35 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "1h ago",
-      "teams": [],
+      "title": "Who are Republic of Ireland's World Cup opponents?",
+      "source": "BBC Sport",
+      "virality_score": 56,
+      "pub_ago": "4h ago",
+      "teams": [
+        "USA"
+      ],
       "files": {
-        "916": "cards/20261212_1258_card1_916.png",
-        "169": "cards/20261212_1258_card1_169.png"
+        "916": "cards/20261212_2235_card1_916.png",
+        "169": "cards/20261212_2235_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+      "title": "Listen: Off the Ball with guest Paul McStay",
       "source": "BBC Sport",
-      "virality_score": 49,
-      "pub_ago": "1h ago",
+      "virality_score": 53,
+      "pub_ago": "35m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261212_1258_card2_916.png",
-        "169": "cards/20261212_1258_card2_169.png"
+        "916": "cards/20261212_2235_card2_916.png",
+        "169": "cards/20261212_2235_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "BBC Women's Football Weekly",
-      "source": "BBC Sport",
-      "virality_score": 48,
-      "pub_ago": "6h ago",
-      "teams": [
-        "Brazil"
-      ],
+      "title": "Gakpo starts for Liverpool vs Leeds, but no Van Dijk LIVE!",
+      "source": "Sky Sports",
+      "virality_score": 46,
+      "pub_ago": "1h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261212_1258_card3_916.png",
-        "169": "cards/20261212_1258_card3_169.png"
+        "916": "cards/20261212_2235_card3_916.png",
+        "169": "cards/20261212_2235_card3_169.png"
       }
     }
   ]
