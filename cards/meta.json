@@ -1,45 +1,43 @@
 {
-  "generated_at": "2026-12-11T22:48:04.527775+08:00",
-  "generated_at_display": "Dec 11, 2026 · 10:48 PM HKT",
+  "generated_at": "2026-12-12T12:58:57.512001+08:00",
+  "generated_at_display": "Dec 12, 2026 · 12:58 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-      "source": "BBC Sport",
-      "virality_score": 55,
-      "pub_ago": "5m ago",
+      "title": "Highlights: Heavyweight humbling as Joshua and Fury finally settle rivalry",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261211_2247_card1_916.png",
-        "169": "cards/20261211_2247_card1_169.png"
+        "916": "cards/20261212_1258_card1_916.png",
+        "169": "cards/20261212_1258_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Middlesbrough's Lankshear set to miss festive period",
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City",
       "source": "BBC Sport",
-      "virality_score": 55,
-      "pub_ago": "54m ago",
+      "virality_score": 49,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261211_2247_card2_916.png",
-        "169": "cards/20261211_2247_card2_169.png"
+        "916": "cards/20261212_1258_card2_916.png",
+        "169": "cards/20261212_1258_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+      "title": "BBC Women's Football Weekly",
       "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "5h ago",
+      "virality_score": 48,
+      "pub_ago": "6h ago",
       "teams": [
-        "Brazil",
-        "England",
-        "Spain"
+        "Brazil"
       ],
       "files": {
-        "916": "cards/20261211_2247_card3_916.png",
-        "169": "cards/20261211_2247_card3_169.png"
+        "916": "cards/20261212_1258_card3_916.png",
+        "169": "cards/20261212_1258_card3_169.png"
       }
     }
   ]
