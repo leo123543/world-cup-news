@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-12T22:35:50.219732+08:00",
-  "generated_at_display": "Dec 12, 2026 · 10:35 PM HKT",
+  "generated_at": "2026-12-13T11:44:21.598572+08:00",
+  "generated_at_display": "Dec 13, 2026 · 11:44 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Who are Republic of Ireland's World Cup opponents?",
-      "source": "BBC Sport",
-      "virality_score": 56,
+      "title": "Greaves dominates Wade in historic victory at the Worlds",
+      "source": "Sky Sports",
+      "virality_score": 45,
       "pub_ago": "4h ago",
-      "teams": [
-        "USA"
-      ],
+      "teams": [],
       "files": {
-        "916": "cards/20261212_2235_card1_916.png",
-        "169": "cards/20261212_2235_card1_169.png"
+        "916": "cards/20261213_1144_card1_916.png",
+        "169": "cards/20261213_1144_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Listen: Off the Ball with guest Paul McStay",
+      "title": "Should Liverpool be concerned about a lack of goals at home?",
       "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "35m ago",
+      "virality_score": 44,
+      "pub_ago": "3h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261212_2235_card2_916.png",
-        "169": "cards/20261212_2235_card2_169.png"
+        "916": "cards/20261213_1144_card2_916.png",
+        "169": "cards/20261213_1144_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Gakpo starts for Liverpool vs Leeds, but no Van Dijk LIVE!",
-      "source": "Sky Sports",
-      "virality_score": 46,
-      "pub_ago": "1h ago",
-      "teams": [],
+      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
+      "source": "BBC Sport",
+      "virality_score": 43,
+      "pub_ago": "3h ago",
+      "teams": [
+        "Belgium"
+      ],
       "files": {
-        "916": "cards/20261212_2235_card3_916.png",
-        "169": "cards/20261212_2235_card3_169.png"
+        "916": "cards/20261213_1144_card3_916.png",
+        "169": "cards/20261213_1144_card3_169.png"
       }
     }
   ]
