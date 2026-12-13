@@ -1,43 +1,44 @@
 {
-  "generated_at": "2026-12-13T11:44:21.598572+08:00",
-  "generated_at_display": "Dec 13, 2026 · 11:44 AM HKT",
+  "generated_at": "2026-12-13T21:03:29.225875+08:00",
+  "generated_at_display": "Dec 13, 2026 · 09:03 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Greaves dominates Wade in historic victory at the Worlds",
-      "source": "Sky Sports",
-      "virality_score": 45,
+      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "source": "BBC Sport",
+      "virality_score": 62,
       "pub_ago": "4h ago",
-      "teams": [],
+      "teams": [
+        "USA",
+        "United States"
+      ],
       "files": {
-        "916": "cards/20261213_1144_card1_916.png",
-        "169": "cards/20261213_1144_card1_169.png"
+        "916": "cards/20261213_2103_card1_916.png",
+        "169": "cards/20261213_2103_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Should Liverpool be concerned about a lack of goals at home?",
+      "title": "Off the Ball take petty & ill-informed look at Scottish football",
       "source": "BBC Sport",
-      "virality_score": 44,
-      "pub_ago": "3h ago",
+      "virality_score": 58,
+      "pub_ago": "3m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261213_1144_card2_916.png",
-        "169": "cards/20261213_1144_card2_169.png"
+        "916": "cards/20261213_2103_card2_916.png",
+        "169": "cards/20261213_2103_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Is Fernandez-Pardo the solution for Newcastle's striker problem?",
-      "source": "BBC Sport",
-      "virality_score": 43,
-      "pub_ago": "3h ago",
-      "teams": [
-        "Belgium"
-      ],
+      "title": "Larkin punishes City error to pull Palace level just before the break!",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "15m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261213_1144_card3_916.png",
-        "169": "cards/20261213_1144_card3_169.png"
+        "916": "cards/20261213_2103_card3_916.png",
+        "169": "cards/20261213_2103_card3_169.png"
       }
     }
   ]
