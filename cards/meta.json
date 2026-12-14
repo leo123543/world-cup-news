@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-12-13T21:03:29.225875+08:00",
-  "generated_at_display": "Dec 13, 2026 · 09:03 PM HKT",
+  "generated_at": "2026-12-14T11:03:41.806787+08:00",
+  "generated_at_display": "Dec 14, 2026 · 11:03 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Have Hayes' once-intimidating USA lost their aura?",
+      "title": "Kane wins inaugural Men's Footballer of the Year award",
       "source": "BBC Sport",
-      "virality_score": 62,
-      "pub_ago": "4h ago",
+      "virality_score": 58,
+      "pub_ago": "6h ago",
       "teams": [
-        "USA",
-        "United States"
+        "England"
       ],
       "files": {
-        "916": "cards/20261213_2103_card1_916.png",
-        "169": "cards/20261213_2103_card1_169.png"
+        "916": "cards/20261214_1103_card1_916.png",
+        "169": "cards/20261214_1103_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Off the Ball take petty & ill-informed look at Scottish football",
+      "title": "Kane is crowned BBC's Sports Personality of the Year",
       "source": "BBC Sport",
-      "virality_score": 58,
-      "pub_ago": "3m ago",
-      "teams": [],
+      "virality_score": 57,
+      "pub_ago": "6h ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261213_2103_card2_916.png",
-        "169": "cards/20261213_2103_card2_169.png"
+        "916": "cards/20261214_1103_card2_916.png",
+        "169": "cards/20261214_1103_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Larkin punishes City error to pull Palace level just before the break!",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "15m ago",
-      "teams": [],
+      "title": "Kane wins BBC Sports Personality of the Year 2026",
+      "source": "BBC Sport",
+      "virality_score": 56,
+      "pub_ago": "7h ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261213_2103_card3_916.png",
-        "169": "cards/20261213_2103_card3_169.png"
+        "916": "cards/20261214_1103_card3_916.png",
+        "169": "cards/20261214_1103_card3_169.png"
       }
     }
   ]
