@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-15T17:20:47.386125+08:00",
-  "generated_at_display": "Dec 15, 2026 · 05:20 PM HKT",
+  "generated_at": "2026-12-16T03:22:12.547109+08:00",
+  "generated_at_display": "Dec 16, 2026 · 03:22 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Which Premier League players are close to yellow-card suspensions?",
+      "title": "What now as Dundee search for eighth manager in eight years?",
       "source": "BBC Sport",
-      "virality_score": 70,
-      "pub_ago": "0m ago",
+      "virality_score": 53,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261215_1720_card1_916.png",
-        "169": "cards/20261215_1720_card1_169.png"
+        "916": "cards/20261216_0321_card1_916.png",
+        "169": "cards/20261216_0321_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Chandhok: Ferrari must involve Hamilton in decision over Vasseur replacement",
+      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
       "source": "Sky Sports",
-      "virality_score": 53,
-      "pub_ago": "20m ago",
+      "virality_score": 49,
+      "pub_ago": "21m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261215_1720_card2_916.png",
-        "169": "cards/20261215_1720_card2_169.png"
+        "916": "cards/20261216_0321_card2_916.png",
+        "169": "cards/20261216_0321_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "SPFL Naughty List: Who Needs to Do Better?",
-      "source": "BBC Sport",
-      "virality_score": 51,
-      "pub_ago": "1h ago",
-      "teams": [],
+      "title": "'Natural position': VAR audio for Gyokeres handball released",
+      "source": "Sky Sports",
+      "virality_score": 48,
+      "pub_ago": "2h ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261215_1720_card3_916.png",
-        "169": "cards/20261215_1720_card3_169.png"
+        "916": "cards/20261216_0321_card3_916.png",
+        "169": "cards/20261216_0321_card3_169.png"
       }
     }
   ]
