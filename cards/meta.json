@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-14T21:45:16.070280+08:00",
-  "generated_at_display": "Dec 14, 2026 · 09:45 PM HKT",
+  "generated_at": "2026-12-15T17:20:47.386125+08:00",
+  "generated_at_display": "Dec 15, 2026 · 05:20 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Can Man Utd find an answer to their defensive mess?",
+      "title": "Which Premier League players are close to yellow-card suspensions?",
       "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "37m ago",
+      "virality_score": 70,
+      "pub_ago": "0m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261214_2144_card1_916.png",
-        "169": "cards/20261214_2144_card1_169.png"
+        "916": "cards/20261215_1720_card1_916.png",
+        "169": "cards/20261215_1720_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'A force of nature' - Rangers & Scotland winger Johnston dies",
-      "source": "BBC Sport",
+      "title": "Chandhok: Ferrari must involve Hamilton in decision over Vasseur replacement",
+      "source": "Sky Sports",
       "virality_score": 53,
-      "pub_ago": "37m ago",
-      "teams": [
-        "Scotland"
-      ],
+      "pub_ago": "20m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261214_2144_card2_916.png",
-        "169": "cards/20261214_2144_card2_169.png"
+        "916": "cards/20261215_1720_card2_916.png",
+        "169": "cards/20261215_1720_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Man City lawyer Pannick 'confident' as appeal begins",
+      "title": "SPFL Naughty List: Who Needs to Do Better?",
       "source": "BBC Sport",
-      "virality_score": 52,
-      "pub_ago": "58m ago",
+      "virality_score": 51,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261214_2144_card3_916.png",
-        "169": "cards/20261214_2144_card3_169.png"
+        "916": "cards/20261215_1720_card3_916.png",
+        "169": "cards/20261215_1720_card3_169.png"
       }
     }
   ]
