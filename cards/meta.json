@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-16T03:22:12.547109+08:00",
-  "generated_at_display": "Dec 16, 2026 · 03:22 AM HKT",
+  "generated_at": "2026-12-16T13:30:32.365857+08:00",
+  "generated_at_display": "Dec 16, 2026 · 01:30 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "What now as Dundee search for eighth manager in eight years?",
-      "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "1h ago",
+      "title": "December 16th - Open door sixteen of the Sky Sports Advent Calendar",
+      "source": "Sky Sports",
+      "virality_score": 48,
+      "pub_ago": "30m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261216_0321_card1_916.png",
-        "169": "cards/20261216_0321_card1_169.png"
+        "916": "cards/20261216_1330_card1_916.png",
+        "169": "cards/20261216_1330_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Nicolson extends MVP deal as she looks to win undisputed glory",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "21m ago",
+      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "source": "BBC Sport",
+      "virality_score": 40,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261216_0321_card2_916.png",
-        "169": "cards/20261216_0321_card2_169.png"
+        "916": "cards/20261216_1330_card2_916.png",
+        "169": "cards/20261216_1330_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "'Natural position': VAR audio for Gyokeres handball released",
+      "title": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
       "source": "Sky Sports",
-      "virality_score": 48,
-      "pub_ago": "2h ago",
-      "teams": [
-        "England"
-      ],
+      "virality_score": 32,
+      "pub_ago": "9h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261216_0321_card3_916.png",
-        "169": "cards/20261216_0321_card3_169.png"
+        "916": "cards/20261216_1330_card3_916.png",
+        "169": "cards/20261216_1330_card3_169.png"
       }
     }
   ]
