@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-16T13:30:32.365857+08:00",
-  "generated_at_display": "Dec 16, 2026 · 01:30 PM HKT",
+  "generated_at": "2026-12-16T19:40:12.499680+08:00",
+  "generated_at_display": "Dec 16, 2026 · 07:40 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "December 16th - Open door sixteen of the Sky Sports Advent Calendar",
-      "source": "Sky Sports",
-      "virality_score": 48,
-      "pub_ago": "30m ago",
+      "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+      "source": "BBC Sport",
+      "virality_score": 55,
+      "pub_ago": "7m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261216_1330_card1_916.png",
-        "169": "cards/20261216_1330_card1_169.png"
+        "916": "cards/20261216_1939_card1_916.png",
+        "169": "cards/20261216_1939_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Cherki's perfect response serves as reminder of magical talent",
+      "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
       "source": "BBC Sport",
-      "virality_score": 40,
-      "pub_ago": "6h ago",
+      "virality_score": 52,
+      "pub_ago": "45m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261216_1330_card2_916.png",
-        "169": "cards/20261216_1330_card2_169.png"
+        "916": "cards/20261216_1939_card2_916.png",
+        "169": "cards/20261216_1939_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Football latest: Toney breaks Ronaldo's SPL season-scoring record",
+      "title": "Humphries: I've been denied 'dream final' with Littler",
       "source": "Sky Sports",
-      "virality_score": 32,
-      "pub_ago": "9h ago",
+      "virality_score": 49,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261216_1330_card3_916.png",
-        "169": "cards/20261216_1330_card3_169.png"
+        "916": "cards/20261216_1939_card3_916.png",
+        "169": "cards/20261216_1939_card3_169.png"
       }
     }
   ]
