@@ -1,41 +1,44 @@
 {
-  "generated_at": "2026-12-17T13:35:20.039741+08:00",
-  "generated_at_display": "Dec 17, 2026 · 01:35 PM HKT",
+  "generated_at": "2026-12-18T01:32:42.884242+08:00",
+  "generated_at_display": "Dec 18, 2026 · 01:32 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "December 17th - Open door seventeen of the Sky Sports Advent Calendar",
+      "title": "The Bullet signs off in style! Bunting clinches victory with brilliant Shanghai checkout!",
       "source": "Sky Sports",
-      "virality_score": 48,
-      "pub_ago": "34m ago",
+      "virality_score": 58,
+      "pub_ago": "55m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261217_1335_card1_916.png",
-        "169": "cards/20261217_1335_card1_169.png"
+        "916": "cards/20261218_0132_card1_916.png",
+        "169": "cards/20261218_0132_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "title": "England's World Cup group stage TV picks revealed",
       "source": "BBC Sport",
-      "virality_score": 43,
-      "pub_ago": "5h ago",
-      "teams": [],
+      "virality_score": 58,
+      "pub_ago": "4h ago",
+      "teams": [
+        "Brazil",
+        "England"
+      ],
       "files": {
-        "916": "cards/20261217_1335_card2_916.png",
-        "169": "cards/20261217_1335_card2_169.png"
+        "916": "cards/20261218_0132_card2_916.png",
+        "169": "cards/20261218_0132_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
       "source": "BBC Sport",
-      "virality_score": 38,
-      "pub_ago": "5h ago",
+      "virality_score": 52,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261217_1335_card3_916.png",
-        "169": "cards/20261217_1335_card3_169.png"
+        "916": "cards/20261218_0132_card3_916.png",
+        "169": "cards/20261218_0132_card3_169.png"
       }
     }
   ]
