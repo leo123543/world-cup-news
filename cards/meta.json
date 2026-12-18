@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-18T12:59:38.368197+08:00",
-  "generated_at_display": "Dec 18, 2026 · 12:59 PM HKT",
+  "generated_at": "2026-12-19T01:17:34.153700+08:00",
+  "generated_at_display": "Dec 19, 2026 · 01:17 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
       "source": "BBC Sport",
-      "virality_score": 51,
-      "pub_ago": "5h ago",
-      "teams": [
-        "United States"
-      ],
+      "virality_score": 59,
+      "pub_ago": "41m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261218_1259_card1_916.png",
-        "169": "cards/20261218_1259_card1_169.png"
+        "916": "cards/20261219_0117_card1_916.png",
+        "169": "cards/20261219_0117_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "title": "Curtis' new Rangers deal 'means everything'",
       "source": "BBC Sport",
-      "virality_score": 39,
-      "pub_ago": "6h ago",
+      "virality_score": 55,
+      "pub_ago": "3m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261218_1259_card2_916.png",
-        "169": "cards/20261218_1259_card2_169.png"
+        "916": "cards/20261219_0117_card2_916.png",
+        "169": "cards/20261219_0117_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "title": "Why Arsenal spent £850k to make Cushing manager",
       "source": "BBC Sport",
-      "virality_score": 36,
-      "pub_ago": "5h ago",
+      "virality_score": 54,
+      "pub_ago": "17m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261218_1259_card3_916.png",
-        "169": "cards/20261218_1259_card3_169.png"
+        "916": "cards/20261219_0117_card3_916.png",
+        "169": "cards/20261219_0117_card3_169.png"
       }
     }
   ]
