@@ -1,44 +1,43 @@
 {
-  "generated_at": "2026-12-18T01:32:42.884242+08:00",
-  "generated_at_display": "Dec 18, 2026 · 01:32 AM HKT",
+  "generated_at": "2026-12-18T12:59:38.368197+08:00",
+  "generated_at_display": "Dec 18, 2026 · 12:59 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "The Bullet signs off in style! Bunting clinches victory with brilliant Shanghai checkout!",
-      "source": "Sky Sports",
-      "virality_score": 58,
-      "pub_ago": "55m ago",
-      "teams": [],
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "source": "BBC Sport",
+      "virality_score": 51,
+      "pub_ago": "5h ago",
+      "teams": [
+        "United States"
+      ],
       "files": {
-        "916": "cards/20261218_0132_card1_916.png",
-        "169": "cards/20261218_0132_card1_169.png"
+        "916": "cards/20261218_1259_card1_916.png",
+        "169": "cards/20261218_1259_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "England's World Cup group stage TV picks revealed",
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
       "source": "BBC Sport",
-      "virality_score": 58,
-      "pub_ago": "4h ago",
-      "teams": [
-        "Brazil",
-        "England"
-      ],
+      "virality_score": 39,
+      "pub_ago": "6h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261218_0132_card2_916.png",
-        "169": "cards/20261218_0132_card2_169.png"
+        "916": "cards/20261218_1259_card2_916.png",
+        "169": "cards/20261218_1259_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
       "source": "BBC Sport",
-      "virality_score": 52,
-      "pub_ago": "1h ago",
+      "virality_score": 36,
+      "pub_ago": "5h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261218_0132_card3_916.png",
-        "169": "cards/20261218_0132_card3_169.png"
+        "916": "cards/20261218_1259_card3_916.png",
+        "169": "cards/20261218_1259_card3_169.png"
       }
     }
   ]
