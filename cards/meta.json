@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-19T01:17:34.153700+08:00",
-  "generated_at_display": "Dec 19, 2026 · 01:17 AM HKT",
+  "generated_at": "2026-12-19T12:53:27.843848+08:00",
+  "generated_at_display": "Dec 19, 2026 · 12:53 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
+      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
       "source": "BBC Sport",
-      "virality_score": 59,
-      "pub_ago": "41m ago",
+      "virality_score": 46,
+      "pub_ago": "7h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261219_0117_card1_916.png",
-        "169": "cards/20261219_0117_card1_169.png"
+        "916": "cards/20261219_1253_card1_916.png",
+        "169": "cards/20261219_1253_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Curtis' new Rangers deal 'means everything'",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
       "source": "BBC Sport",
-      "virality_score": 55,
-      "pub_ago": "3m ago",
-      "teams": [],
+      "virality_score": 43,
+      "pub_ago": "8h ago",
+      "teams": [
+        "United States"
+      ],
       "files": {
-        "916": "cards/20261219_0117_card2_916.png",
-        "169": "cards/20261219_0117_card2_169.png"
+        "916": "cards/20261219_1253_card2_916.png",
+        "169": "cards/20261219_1253_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Why Arsenal spent £850k to make Cushing manager",
-      "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "17m ago",
+      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+      "source": "Sky Sports",
+      "virality_score": 33,
+      "pub_ago": "5h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261219_0117_card3_916.png",
-        "169": "cards/20261219_0117_card3_169.png"
+        "916": "cards/20261219_1253_card3_916.png",
+        "169": "cards/20261219_1253_card3_169.png"
       }
     }
   ]
