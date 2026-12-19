@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-19T12:53:27.843848+08:00",
-  "generated_at_display": "Dec 19, 2026 · 12:53 PM HKT",
+  "generated_at": "2026-12-20T00:25:21.513481+08:00",
+  "generated_at_display": "Dec 20, 2026 · 12:25 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "source": "BBC Sport",
-      "virality_score": 46,
-      "pub_ago": "7h ago",
+      "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
+      "source": "Sky Sports",
+      "virality_score": 57,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261219_1253_card1_916.png",
-        "169": "cards/20261219_1253_card1_169.png"
+        "916": "cards/20261220_0025_card1_916.png",
+        "169": "cards/20261220_0025_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "source": "BBC Sport",
-      "virality_score": 43,
-      "pub_ago": "8h ago",
-      "teams": [
-        "United States"
-      ],
+      "title": "Haaland denied penalty but Man City still lead Hull LIVE!",
+      "source": "Sky Sports",
+      "virality_score": 52,
+      "pub_ago": "3h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261219_1253_card2_916.png",
-        "169": "cards/20261219_1253_card2_169.png"
+        "916": "cards/20261220_0025_card2_916.png",
+        "169": "cards/20261220_0025_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
+      "title": "Earps saves ANOTHER penalty in London City win at Villa",
       "source": "Sky Sports",
-      "virality_score": 33,
-      "pub_ago": "5h ago",
-      "teams": [],
+      "virality_score": 51,
+      "pub_ago": "55m ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261219_1253_card3_916.png",
-        "169": "cards/20261219_1253_card3_169.png"
+        "916": "cards/20261220_0025_card3_916.png",
+        "169": "cards/20261220_0025_card3_169.png"
       }
     }
   ]
