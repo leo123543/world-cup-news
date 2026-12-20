@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-20T00:25:21.513481+08:00",
-  "generated_at_display": "Dec 20, 2026 · 12:25 AM HKT",
+  "generated_at": "2026-12-20T12:42:15.769002+08:00",
+  "generated_at_display": "Dec 20, 2026 · 12:42 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Chelsea edge past Brighton to extend WSL lead ahead of winter break",
-      "source": "Sky Sports",
-      "virality_score": 57,
-      "pub_ago": "2h ago",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "source": "BBC Sport",
+      "virality_score": 44,
+      "pub_ago": "4h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261220_0025_card1_916.png",
-        "169": "cards/20261220_0025_card1_169.png"
+        "916": "cards/20261220_1241_card1_916.png",
+        "169": "cards/20261220_1241_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Haaland denied penalty but Man City still lead Hull LIVE!",
-      "source": "Sky Sports",
-      "virality_score": 52,
-      "pub_ago": "3h ago",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "source": "BBC Sport",
+      "virality_score": 40,
+      "pub_ago": "4h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261220_0025_card2_916.png",
-        "169": "cards/20261220_0025_card2_169.png"
+        "916": "cards/20261220_1241_card2_916.png",
+        "169": "cards/20261220_1241_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Earps saves ANOTHER penalty in London City win at Villa",
-      "source": "Sky Sports",
-      "virality_score": 51,
-      "pub_ago": "55m ago",
-      "teams": [
-        "England"
-      ],
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "source": "BBC Sport",
+      "virality_score": 40,
+      "pub_ago": "4h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261220_0025_card3_916.png",
-        "169": "cards/20261220_0025_card3_169.png"
+        "916": "cards/20261220_1241_card3_916.png",
+        "169": "cards/20261220_1241_card3_169.png"
       }
     }
   ]
