@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-20T12:42:15.769002+08:00",
-  "generated_at_display": "Dec 20, 2026 · 12:42 PM HKT",
+  "generated_at": "2026-12-21T00:40:34.112283+08:00",
+  "generated_at_display": "Dec 21, 2026 · 12:40 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Spurs crying out for a goalscorer - and a penalty",
-      "source": "BBC Sport",
-      "virality_score": 44,
-      "pub_ago": "4h ago",
+      "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "40m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261220_1241_card1_916.png",
-        "169": "cards/20261220_1241_card1_169.png"
+        "916": "cards/20261221_0040_card1_916.png",
+        "169": "cards/20261221_0040_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-      "source": "BBC Sport",
-      "virality_score": 40,
-      "pub_ago": "4h ago",
-      "teams": [],
+      "title": "'Seriously professional England earn one of best overseas wins'",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "10m ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261220_1241_card2_916.png",
-        "169": "cards/20261220_1241_card2_169.png"
+        "916": "cards/20261221_0040_card2_916.png",
+        "169": "cards/20261221_0040_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Could Valdimarsson have saved Barnes' free-kick?",
-      "source": "BBC Sport",
-      "virality_score": 40,
-      "pub_ago": "4h ago",
+      "title": "Forest survive nervy finish to secure win against Everton",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "21m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261220_1241_card3_916.png",
-        "169": "cards/20261220_1241_card3_169.png"
+        "916": "cards/20261221_0040_card3_916.png",
+        "169": "cards/20261221_0040_card3_169.png"
       }
     }
   ]
