@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-21T13:11:16.089887+08:00",
-  "generated_at_display": "Dec 21, 2026 · 01:11 PM HKT",
+  "generated_at": "2026-12-22T04:43:08.769013+08:00",
+  "generated_at_display": "Dec 22, 2026 · 04:43 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "December 21st - Open door twenty one of the Sky Sports Advent Calendar",
+      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
       "source": "Sky Sports",
       "virality_score": 49,
-      "pub_ago": "10m ago",
+      "pub_ago": "19m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261221_1310_card1_916.png",
-        "169": "cards/20261221_1310_card1_169.png"
+        "916": "cards/20261222_0442_card1_916.png",
+        "169": "cards/20261222_0442_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+      "title": "Burnley under transfer embargo for late accounts",
       "source": "BBC Sport",
-      "virality_score": 41,
-      "pub_ago": "5h ago",
+      "virality_score": 49,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261221_1310_card2_916.png",
-        "169": "cards/20261221_1310_card2_169.png"
+        "916": "cards/20261222_0442_card2_916.png",
+        "169": "cards/20261222_0442_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Man Utd players need to acknowledge relegation battle - Rooney",
+      "title": "BBC Women's Football Weekly",
       "source": "BBC Sport",
-      "virality_score": 35,
-      "pub_ago": "5h ago",
+      "virality_score": 48,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261221_1310_card3_916.png",
-        "169": "cards/20261221_1310_card3_169.png"
+        "916": "cards/20261222_0442_card3_916.png",
+        "169": "cards/20261222_0442_card3_169.png"
       }
     }
   ]
