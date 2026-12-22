@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-22T04:43:08.769013+08:00",
-  "generated_at_display": "Dec 22, 2026 · 04:43 AM HKT",
+  "generated_at": "2026-12-22T14:28:13.093715+08:00",
+  "generated_at_display": "Dec 22, 2026 · 02:28 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Man City charges Q&A: What happens now the appeal hearing is done?",
+      "title": "December 22nd - Open door twenty two of the Sky Sports Advent Calendar",
       "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "19m ago",
+      "virality_score": 45,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261222_0442_card1_916.png",
-        "169": "cards/20261222_0442_card1_169.png"
+        "916": "cards/20261222_1427_card1_916.png",
+        "169": "cards/20261222_1427_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Burnley under transfer embargo for late accounts",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
       "source": "BBC Sport",
-      "virality_score": 49,
-      "pub_ago": "1h ago",
+      "virality_score": 37,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261222_0442_card2_916.png",
-        "169": "cards/20261222_0442_card2_169.png"
+        "916": "cards/20261222_1427_card2_916.png",
+        "169": "cards/20261222_1427_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "BBC Women's Football Weekly",
+      "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
       "source": "BBC Sport",
-      "virality_score": 48,
-      "pub_ago": "2h ago",
+      "virality_score": 34,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261222_0442_card3_916.png",
-        "169": "cards/20261222_0442_card3_169.png"
+        "916": "cards/20261222_1427_card3_916.png",
+        "169": "cards/20261222_1427_card3_169.png"
       }
     }
   ]
