@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-23T13:47:24.546946+08:00",
-  "generated_at_display": "Dec 23, 2026 · 01:47 PM HKT",
+  "generated_at": "2026-12-24T02:34:16.512060+08:00",
+  "generated_at_display": "Dec 24, 2026 · 02:34 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Ruiz leaves Brighton after only four months",
-      "source": "BBC Sport",
-      "virality_score": 37,
-      "pub_ago": "5h ago",
+      "title": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
+      "source": "Sky Sports",
+      "virality_score": 59,
+      "pub_ago": "33m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261223_1347_card1_916.png",
-        "169": "cards/20261223_1347_card1_169.png"
+        "916": "cards/20261224_0233_card1_916.png",
+        "169": "cards/20261224_0233_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
+      "title": "VOTE: Best Premier League goal of 2026",
       "source": "Sky Sports",
-      "virality_score": 35,
-      "pub_ago": "5h ago",
-      "teams": [
-        "New Zealand"
-      ],
+      "virality_score": 57,
+      "pub_ago": "2h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261223_1347_card2_916.png",
-        "169": "cards/20261223_1347_card2_169.png"
+        "916": "cards/20261224_0233_card2_916.png",
+        "169": "cards/20261224_0233_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Las Vegas awarded NBA franchise",
-      "source": "Sky Sports",
-      "virality_score": 30,
-      "pub_ago": "6h ago",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "source": "BBC Sport",
+      "virality_score": 56,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261223_1347_card3_916.png",
-        "169": "cards/20261223_1347_card3_169.png"
+        "916": "cards/20261224_0233_card3_916.png",
+        "169": "cards/20261224_0233_card3_169.png"
       }
     }
   ]
