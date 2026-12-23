@@ -1,46 +1,43 @@
 {
-  "generated_at": "2026-12-23T02:39:16.191621+08:00",
-  "generated_at_display": "Dec 23, 2026 · 02:39 AM HKT",
+  "generated_at": "2026-12-23T13:47:24.546946+08:00",
+  "generated_at_display": "Dec 23, 2026 · 01:47 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Bellingham takes nan as he is honoured by hometown",
+      "title": "Ruiz leaves Brighton after only four months",
       "source": "BBC Sport",
-      "virality_score": 61,
-      "pub_ago": "1h ago",
-      "teams": [
-        "England"
-      ],
+      "virality_score": 37,
+      "pub_ago": "5h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261223_0238_card1_916.png",
-        "169": "cards/20261223_0238_card1_169.png"
+        "916": "cards/20261223_1347_card1_916.png",
+        "169": "cards/20261223_1347_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "source": "BBC Sport",
-      "virality_score": 60,
-      "pub_ago": "3h ago",
+      "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
+      "source": "Sky Sports",
+      "virality_score": 35,
+      "pub_ago": "5h ago",
       "teams": [
-        "Saudi Arabia",
-        "Qatar"
+        "New Zealand"
       ],
       "files": {
-        "916": "cards/20261223_0238_card2_916.png",
-        "169": "cards/20261223_0238_card2_169.png"
+        "916": "cards/20261223_1347_card2_916.png",
+        "169": "cards/20261223_1347_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "source": "BBC Sport",
-      "virality_score": 53,
-      "pub_ago": "40m ago",
+      "title": "Las Vegas awarded NBA franchise",
+      "source": "Sky Sports",
+      "virality_score": 30,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261223_0238_card3_916.png",
-        "169": "cards/20261223_0238_card3_169.png"
+        "916": "cards/20261223_1347_card3_916.png",
+        "169": "cards/20261223_1347_card3_169.png"
       }
     }
   ]
