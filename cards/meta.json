@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-24T13:49:36.962262+08:00",
-  "generated_at_display": "Dec 24, 2026 · 01:49 PM HKT",
+  "generated_at": "2026-12-25T02:12:25.646008+08:00",
+  "generated_at_display": "Dec 25, 2026 · 02:12 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "World Darts Championship: Latest results and confirmed third-round schedule",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "source": "Sky Sports",
-      "virality_score": 42,
-      "pub_ago": "6h ago",
-      "teams": [],
+      "virality_score": 62,
+      "pub_ago": "47m ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261224_1349_card1_916.png",
-        "169": "cards/20261224_1349_card1_169.png"
+        "916": "cards/20261225_0212_card1_916.png",
+        "169": "cards/20261225_0212_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Rogers joins Bellingham in receiving council's highest honour",
-      "source": "BBC Sport",
-      "virality_score": 38,
-      "pub_ago": "8h ago",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "source": "Sky Sports",
+      "virality_score": 54,
+      "pub_ago": "3h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261224_1349_card2_916.png",
-        "169": "cards/20261224_1349_card2_169.png"
+        "916": "cards/20261225_0212_card2_916.png",
+        "169": "cards/20261225_0212_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
       "source": "BBC Sport",
-      "virality_score": 34,
-      "pub_ago": "10h ago",
+      "virality_score": 50,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261224_1349_card3_916.png",
-        "169": "cards/20261224_1349_card3_169.png"
+        "916": "cards/20261225_0212_card3_916.png",
+        "169": "cards/20261225_0212_card3_169.png"
       }
     }
   ]
