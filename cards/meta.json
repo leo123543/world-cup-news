@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-25T02:12:25.646008+08:00",
-  "generated_at_display": "Dec 25, 2026 · 02:12 AM HKT",
+  "generated_at": "2026-12-25T13:41:10.421935+08:00",
+  "generated_at_display": "Dec 25, 2026 · 01:41 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
-      "source": "Sky Sports",
-      "virality_score": 62,
-      "pub_ago": "47m ago",
-      "teams": [
-        "England"
-      ],
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "source": "BBC Sport",
+      "virality_score": 50,
+      "pub_ago": "6h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261225_0212_card1_916.png",
-        "169": "cards/20261225_0212_card1_169.png"
+        "916": "cards/20261225_1340_card1_916.png",
+        "169": "cards/20261225_1340_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "title": "Draper to skip Australian Open as comeback delayed",
       "source": "Sky Sports",
-      "virality_score": 54,
-      "pub_ago": "3h ago",
+      "virality_score": 31,
+      "pub_ago": "11h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261225_0212_card2_916.png",
-        "169": "cards/20261225_0212_card2_169.png"
+        "916": "cards/20261225_1340_card2_916.png",
+        "169": "cards/20261225_1340_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
       "source": "BBC Sport",
-      "virality_score": 50,
-      "pub_ago": "1h ago",
+      "virality_score": 30,
+      "pub_ago": "21h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261225_0212_card3_916.png",
-        "169": "cards/20261225_0212_card3_169.png"
+        "916": "cards/20261225_1340_card3_916.png",
+        "169": "cards/20261225_1340_card3_169.png"
       }
     }
   ]
