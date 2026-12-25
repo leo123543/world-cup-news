@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-25T13:41:10.421935+08:00",
-  "generated_at_display": "Dec 25, 2026 · 01:41 PM HKT",
+  "generated_at": "2026-12-26T02:14:03.374816+08:00",
+  "generated_at_display": "Dec 26, 2026 · 02:14 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "source": "BBC Sport",
-      "virality_score": 50,
-      "pub_ago": "6h ago",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "source": "Sky Sports",
+      "virality_score": 45,
+      "pub_ago": "1h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261225_1340_card1_916.png",
-        "169": "cards/20261225_1340_card1_169.png"
+        "916": "cards/20261226_0213_card1_916.png",
+        "169": "cards/20261226_0213_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Draper to skip Australian Open as comeback delayed",
-      "source": "Sky Sports",
-      "virality_score": 31,
-      "pub_ago": "11h ago",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "source": "BBC Sport",
+      "virality_score": 35,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261225_1340_card2_916.png",
-        "169": "cards/20261225_1340_card2_169.png"
+        "916": "cards/20261226_0213_card2_916.png",
+        "169": "cards/20261226_0213_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "source": "BBC Sport",
-      "virality_score": 30,
-      "pub_ago": "21h ago",
-      "teams": [],
+      "title": "The stories that defined sport in 2026",
+      "source": "Sky Sports",
+      "virality_score": 31,
+      "pub_ago": "10h ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261225_1340_card3_916.png",
-        "169": "cards/20261225_1340_card3_169.png"
+        "916": "cards/20261226_0213_card3_916.png",
+        "169": "cards/20261226_0213_card3_169.png"
       }
     }
   ]
