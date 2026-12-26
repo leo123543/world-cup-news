@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-26T13:35:49.411766+08:00",
-  "generated_at_display": "Dec 26, 2026 · 01:35 PM HKT",
+  "generated_at": "2026-12-27T01:15:37.307642+08:00",
+  "generated_at_display": "Dec 27, 2026 · 01:15 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "NFL: Allen heroics help Bills end Broncos record on Christmas Day",
-      "source": "Sky Sports",
-      "virality_score": 40,
-      "pub_ago": "4h ago",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "source": "BBC Sport",
+      "virality_score": 58,
+      "pub_ago": "46m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261226_1335_card1_916.png",
-        "169": "cards/20261226_1335_card1_169.png"
+        "916": "cards/20261227_0115_card1_916.png",
+        "169": "cards/20261227_0115_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
-      "source": "Sky Sports",
-      "virality_score": 29,
-      "pub_ago": "6h ago",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "source": "BBC Sport",
+      "virality_score": 54,
+      "pub_ago": "23m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261226_1335_card2_916.png",
-        "169": "cards/20261226_1335_card2_169.png"
+        "916": "cards/20261227_0115_card2_916.png",
+        "169": "cards/20261227_0115_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "source": "BBC Sport",
-      "virality_score": 16,
-      "pub_ago": "17h ago",
-      "teams": [],
+      "title": "Root gets the all clear after second Test injury scare",
+      "source": "Sky Sports",
+      "virality_score": 52,
+      "pub_ago": "15m ago",
+      "teams": [
+        "England"
+      ],
       "files": {
-        "916": "cards/20261226_1335_card3_916.png",
-        "169": "cards/20261226_1335_card3_169.png"
+        "916": "cards/20261227_0115_card3_916.png",
+        "169": "cards/20261227_0115_card3_169.png"
       }
     }
   ]
