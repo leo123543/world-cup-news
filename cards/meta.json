@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-26T02:14:03.374816+08:00",
-  "generated_at_display": "Dec 26, 2026 · 02:14 AM HKT",
+  "generated_at": "2026-12-26T13:35:49.411766+08:00",
+  "generated_at_display": "Dec 26, 2026 · 01:35 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "title": "NFL: Allen heroics help Bills end Broncos record on Christmas Day",
       "source": "Sky Sports",
-      "virality_score": 45,
-      "pub_ago": "1h ago",
+      "virality_score": 40,
+      "pub_ago": "4h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261226_0213_card1_916.png",
-        "169": "cards/20261226_0213_card1_169.png"
+        "916": "cards/20261226_1335_card1_916.png",
+        "169": "cards/20261226_1335_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "source": "BBC Sport",
-      "virality_score": 35,
+      "title": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
+      "source": "Sky Sports",
+      "virality_score": 29,
       "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261226_0213_card2_916.png",
-        "169": "cards/20261226_0213_card2_169.png"
+        "916": "cards/20261226_1335_card2_916.png",
+        "169": "cards/20261226_1335_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "The stories that defined sport in 2026",
-      "source": "Sky Sports",
-      "virality_score": 31,
-      "pub_ago": "10h ago",
-      "teams": [
-        "England"
-      ],
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "source": "BBC Sport",
+      "virality_score": 16,
+      "pub_ago": "17h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261226_0213_card3_916.png",
-        "169": "cards/20261226_0213_card3_169.png"
+        "916": "cards/20261226_1335_card3_916.png",
+        "169": "cards/20261226_1335_card3_169.png"
       }
     }
   ]
