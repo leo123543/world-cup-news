@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-28T01:44:19.671706+08:00",
-  "generated_at_display": "Dec 28, 2026 · 01:44 AM HKT",
+  "generated_at": "2026-12-28T13:55:32.986818+08:00",
+  "generated_at_display": "Dec 28, 2026 · 01:55 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+      "title": "How Rashford gave Man Utd something different in number nine role",
       "source": "BBC Sport",
-      "virality_score": 50,
-      "pub_ago": "1h ago",
+      "virality_score": 44,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261228_0144_card1_916.png",
-        "169": "cards/20261228_0144_card1_169.png"
+        "916": "cards/20261228_1355_card1_916.png",
+        "169": "cards/20261228_1355_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Love Me Tender impresses Mullins with Future Champions success",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "1h ago",
+      "title": "Rashford scores stunner as Man Utd beat Forest",
+      "source": "BBC Sport",
+      "virality_score": 37,
+      "pub_ago": "8h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261228_0144_card2_916.png",
-        "169": "cards/20261228_0144_card2_169.png"
+        "916": "cards/20261228_1355_card2_916.png",
+        "169": "cards/20261228_1355_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Crystal Palace vs Arsenal team news LIVE!",
-      "source": "Sky Sports",
-      "virality_score": 48,
-      "pub_ago": "28m ago",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "source": "BBC Sport",
+      "virality_score": 37,
+      "pub_ago": "8h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261228_0144_card3_916.png",
-        "169": "cards/20261228_0144_card3_169.png"
+        "916": "cards/20261228_1355_card3_916.png",
+        "169": "cards/20261228_1355_card3_169.png"
       }
     }
   ]
