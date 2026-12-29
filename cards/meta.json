@@ -1,41 +1,43 @@
 {
-  "generated_at": "2026-12-29T14:54:47.970839+08:00",
-  "generated_at_display": "Dec 29, 2026 · 02:54 PM HKT",
+  "generated_at": "2026-12-30T03:32:29.899947+08:00",
+  "generated_at_display": "Dec 30, 2026 · 03:32 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Who am I? Plus today's other quizzes",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
       "source": "BBC Sport",
       "virality_score": 54,
-      "pub_ago": "18m ago",
-      "teams": [],
+      "pub_ago": "5h ago",
+      "teams": [
+        "USA"
+      ],
       "files": {
-        "916": "cards/20261229_1454_card1_916.png",
-        "169": "cards/20261229_1454_card1_169.png"
+        "916": "cards/20261230_0332_card1_916.png",
+        "169": "cards/20261230_0332_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "EFL preview: Goodbye or good riddance to 2026?",
+      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
       "source": "BBC Sport",
-      "virality_score": 32,
-      "pub_ago": "11h ago",
+      "virality_score": 54,
+      "pub_ago": "10m ago",
       "teams": [],
       "files": {
-        "916": "cards/20261229_1454_card2_916.png",
-        "169": "cards/20261229_1454_card2_169.png"
+        "916": "cards/20261230_0332_card2_916.png",
+        "169": "cards/20261230_0332_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "O'Sullivan beaten in thrilling British Seniors Open final",
+      "title": "Bunting ends Van Barneveld's run to cruise into last 16 of Worlds",
       "source": "Sky Sports",
-      "virality_score": 29,
-      "pub_ago": "7h ago",
+      "virality_score": 49,
+      "pub_ago": "2h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261229_1454_card3_916.png",
-        "169": "cards/20261229_1454_card3_169.png"
+        "916": "cards/20261230_0332_card3_916.png",
+        "169": "cards/20261230_0332_card3_169.png"
       }
     }
   ]
