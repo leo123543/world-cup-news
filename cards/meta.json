@@ -1,43 +1,41 @@
 {
-  "generated_at": "2026-12-30T03:32:29.899947+08:00",
-  "generated_at_display": "Dec 30, 2026 · 03:32 AM HKT",
+  "generated_at": "2026-12-30T13:58:03.171061+08:00",
+  "generated_at_display": "Dec 30, 2026 · 01:58 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
-      "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "5h ago",
-      "teams": [
-        "USA"
-      ],
+      "title": "Burnley finally win their first home game of 2026 at the last time of asking",
+      "source": "Sky Sports",
+      "virality_score": 42,
+      "pub_ago": "8h ago",
+      "teams": [],
       "files": {
-        "916": "cards/20261230_0332_card1_916.png",
-        "169": "cards/20261230_0332_card1_169.png"
+        "916": "cards/20261230_1357_card1_916.png",
+        "169": "cards/20261230_1357_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Chelsea open to selling Fofana - Wednesday's gossip",
-      "source": "BBC Sport",
-      "virality_score": 54,
-      "pub_ago": "10m ago",
+      "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown",
+      "source": "Sky Sports",
+      "virality_score": 38,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261230_0332_card2_916.png",
-        "169": "cards/20261230_0332_card2_169.png"
+        "916": "cards/20261230_1357_card2_916.png",
+        "169": "cards/20261230_1357_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "Bunting ends Van Barneveld's run to cruise into last 16 of Worlds",
-      "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "2h ago",
+      "title": "'Be careful what you wish for' - Moyes warns fans",
+      "source": "BBC Sport",
+      "virality_score": 35,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20261230_0332_card3_916.png",
-        "169": "cards/20261230_0332_card3_169.png"
+        "916": "cards/20261230_1357_card3_916.png",
+        "169": "cards/20261230_1357_card3_169.png"
       }
     }
   ]
