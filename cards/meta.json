@@ -1,45 +1,41 @@
 {
-  "generated_at": "2027-01-01T14:27:08.064285+08:00",
-  "generated_at_display": "Jan 01, 2027 · 02:27 PM HKT",
+  "generated_at": "2027-01-02T03:21:56.603922+08:00",
+  "generated_at_display": "Jan 02, 2027 · 03:21 AM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Incredible Loughnane signs off 2026 with five-timer to bring final tally to 312",
-      "source": "Sky Sports",
-      "virality_score": 34,
-      "pub_ago": "13h ago",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "source": "BBC Sport",
+      "virality_score": 57,
+      "pub_ago": "13m ago",
       "teams": [],
       "files": {
-        "916": "cards/20270101_1426_card1_916.png",
-        "169": "cards/20270101_1426_card1_169.png"
+        "916": "cards/20270102_0321_card1_916.png",
+        "169": "cards/20270102_0321_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "source": "BBC Sport",
-      "virality_score": 30,
-      "pub_ago": "22h ago",
-      "teams": [
-        "Mexico"
-      ],
+      "title": "Just like that! Laurent heads Burnley's third to complete comeback!",
+      "source": "Sky Sports",
+      "virality_score": 50,
+      "pub_ago": "17m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20270101_1426_card2_916.png",
-        "169": "cards/20270101_1426_card2_169.png"
+        "916": "cards/20270102_0321_card2_916.png",
+        "169": "cards/20270102_0321_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "What were the most-read Scottish sport stories of 2026?",
-      "source": "BBC Sport",
-      "virality_score": 30,
-      "pub_ago": "19h ago",
-      "teams": [
-        "Scotland"
-      ],
+      "title": "TWO goals in TWO minutes! Burnley equalise in style against Sheff Utd",
+      "source": "Sky Sports",
+      "virality_score": 49,
+      "pub_ago": "34m ago",
+      "teams": [],
       "files": {
-        "916": "cards/20270101_1426_card3_916.png",
-        "169": "cards/20270101_1426_card3_169.png"
+        "916": "cards/20270102_0321_card3_916.png",
+        "169": "cards/20270102_0321_card3_169.png"
       }
     }
   ]
