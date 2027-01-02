@@ -1,41 +1,41 @@
 {
-  "generated_at": "2027-01-02T03:21:56.603922+08:00",
-  "generated_at_display": "Jan 02, 2027 · 03:21 AM HKT",
+  "generated_at": "2027-01-02T13:50:08.647831+08:00",
+  "generated_at_display": "Jan 02, 2027 · 01:50 PM HKT",
   "cards": [
     {
       "rank": 1,
-      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-      "source": "BBC Sport",
-      "virality_score": 57,
-      "pub_ago": "13m ago",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "source": "Sky Sports",
+      "virality_score": 39,
+      "pub_ago": "7h ago",
       "teams": [],
       "files": {
-        "916": "cards/20270102_0321_card1_916.png",
-        "169": "cards/20270102_0321_card1_169.png"
+        "916": "cards/20270102_1349_card1_916.png",
+        "169": "cards/20270102_1349_card1_169.png"
       }
     },
     {
       "rank": 2,
-      "title": "Just like that! Laurent heads Burnley's third to complete comeback!",
-      "source": "Sky Sports",
-      "virality_score": 50,
-      "pub_ago": "17m ago",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "source": "BBC Sport",
+      "virality_score": 36,
+      "pub_ago": "5h ago",
       "teams": [],
       "files": {
-        "916": "cards/20270102_0321_card2_916.png",
-        "169": "cards/20270102_0321_card2_169.png"
+        "916": "cards/20270102_1349_card2_916.png",
+        "169": "cards/20270102_1349_card2_169.png"
       }
     },
     {
       "rank": 3,
-      "title": "TWO goals in TWO minutes! Burnley equalise in style against Sheff Utd",
+      "title": "Why Littler vs Humphries semi-final will be 'absolute belter'",
       "source": "Sky Sports",
-      "virality_score": 49,
-      "pub_ago": "34m ago",
+      "virality_score": 33,
+      "pub_ago": "6h ago",
       "teams": [],
       "files": {
-        "916": "cards/20270102_0321_card3_916.png",
-        "169": "cards/20270102_0321_card3_169.png"
+        "916": "cards/20270102_1349_card3_916.png",
+        "169": "cards/20270102_1349_card3_169.png"
       }
     }
   ]
